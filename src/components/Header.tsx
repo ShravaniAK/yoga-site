@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom'
 const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/classes', label: 'Classes' },
+  { to: '/blog', label: 'Blog' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ]
@@ -19,7 +20,7 @@ export default function Header() {
             <NavLink
               key={link.to}
               to={link.to}
-              end
+              end={link.to === '/'}
               className={({ isActive }) =>
                 isActive ? 'text-teal-700' : 'text-stone-600 hover:text-stone-900'
               }
